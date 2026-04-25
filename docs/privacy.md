@@ -1,0 +1,47 @@
+# Privacy Policy for FermaxWear
+
+**Last updated: May 22, 2024**
+
+FermaxWear ("we", "us", or "our") respects your privacy and is committed to protecting it. This Privacy Policy explains how our mobile and wearable applications (the "App") handle information.
+
+## 1. Introduction
+FermaxWear is an independent application designed for Wear OS and Apple Watch devices to provide convenient access to Fermax door entry systems. This App is not affiliated with, authorized, maintained, sponsored, or endorsed by Fermax.
+
+## 2. Information We Do Not Collect
+We do not collect, store, or transmit any of your personal data to our own servers. 
+- We do not have a backend server.
+- We do not track your usage.
+- We do not use cookies or any tracking technologies.
+
+## 3. Information Handled Locally
+The App requires certain information to function, which is handled exclusively on your device:
+- **Authentication Tokens:** To communicate with the Fermax Cloud API, the App stores authentication tokens (access and refresh tokens).
+- **Device Configuration:** The App stores identifiers for your Fermax devices and door keys to allow for quick actions.
+
+**Security:** On Android (Wear OS), these tokens are stored using `EncryptedSharedPreferences` with hardware-backed encryption (AES-256 GCM). On iOS (Apple Watch), equivalent secure storage mechanisms (Keychain) are used.
+
+## 4. Third-Party Services
+The App communicates directly with **Fermax Cloud Services**. By using this App, you are also subject to Fermax's own Privacy Policy. Your login credentials (email and password) are used only once to authenticate with Fermax Cloud and are never stored by this App; they are exchanged for the tokens mentioned in Section 3.
+
+## 5. Permissions
+The App may request the following permissions:
+- **Internet Access:** Required to communicate with Fermax Cloud to open doors and fetch device status.
+- **Notifications:** (Optional) To provide status updates on door actions.
+
+## 6. Data Retention
+Since we do not collect your data, we do not retain it. All local data (tokens and configuration) is deleted if you:
+- Log out of the App.
+- Clear the App's data in system settings.
+- Uninstall the App.
+
+## 7. Changes to This Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+## 8. Contact Us
+If you have any questions about this Privacy Policy, you can contact us at:
+**kshmlg@proton.me**
+
+Or via the GitHub repository where this project is hosted.
+
+---
+*This privacy policy is designed to be compliant with standard App Store and Google Play Store requirements for independent clients.*
