@@ -1,8 +1,8 @@
 # Privacy Policy for FermaxWear
 
-**Last updated: May 22, 2024**
+**Last updated: December 25, 2026**
 
-FermaxWear ("we", "us", or "our") respects your privacy and is committed to protecting it. This Privacy Policy explains how our mobile and wearable applications (the "App") handle information.
+FermaxWear ("we", "us", or "our") respects your privacy and is committed to protecting it. This Privacy Policy explains how our wearable applications (the "App") handle information.
 
 ## 1. Introduction
 FermaxWear is an independent application designed for Wear OS and Apple Watch devices to provide convenient access to Fermax door entry systems. This App is not affiliated with, authorized, maintained, sponsored, or endorsed by Fermax.
@@ -16,9 +16,9 @@ We do not collect, store, or transmit any of your personal data to our own serve
 ## 3. Information Handled Locally
 The App requires certain information to function, which is handled exclusively on your device:
 - **Authentication Tokens:** To communicate with the Fermax Cloud API, the App stores authentication tokens (access and refresh tokens).
-- **Device Configuration:** The App stores identifiers for your Fermax devices and door keys to allow for quick actions.
+- **Device Configuration:** The App stores identifiers for your Fermax devices and door keys to allow for quick actions, along with your default door, your settings and the time you last opened a door.
 
-**Security:** On Android (Wear OS), these tokens are stored using `EncryptedSharedPreferences` with hardware-backed encryption (AES-256 GCM). On iOS (Apple Watch), equivalent secure storage mechanisms (Keychain) are used.
+**Security:** On Wear OS, the tokens and settings are encrypted with AES-256-GCM under a key held in the Android Keystore, which never leaves the watch; this data is excluded from Android backup and device transfer. On Apple Watch, the tokens are stored in the Keychain and the settings in the app's own storage, shared only with the app's watch-face widget.
 
 ## 4. Third-Party Services
 The App communicates directly with **Fermax Cloud Services**. By using this App, you are also subject to Fermax's own Privacy Policy. Your login credentials (email and password) are used only once to authenticate with Fermax Cloud and are never stored by this App; they are exchanged for the tokens mentioned in Section 3.
@@ -26,13 +26,14 @@ The App communicates directly with **Fermax Cloud Services**. By using this App,
 ## 5. Permissions
 The App may request the following permissions:
 - **Internet Access:** Required to communicate with Fermax Cloud to open doors and fetch device status.
-- **Notifications:** (Optional) To provide status updates on door actions.
+
+The App requests no other permissions and sends no notifications.
 
 ## 6. Data Retention
-Since we do not collect your data, we do not retain it. All local data (tokens and configuration) is deleted if you:
-- Log out of the App.
-- Clear the App's data in system settings.
-- Uninstall the App.
+Since we do not collect your data, we do not retain it. Data stored on your watch is kept until you remove it:
+- **Logging out** deletes the authentication tokens. The App keeps your default door, your settings and the time you last opened a door, so they are still there when you sign in again.
+- **On Wear OS,** clearing the App's data in system settings or uninstalling the App deletes everything it stored.
+- **On Apple Watch,** uninstalling the App deletes its settings. The system may keep the authentication tokens in the Keychain after that, so log out before you uninstall the App.
 
 ## 7. Changes to This Policy
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
