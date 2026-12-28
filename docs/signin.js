@@ -31,6 +31,9 @@ async function start() {
   // Inside another site's frame, someone else could be drawing over the form.
   if (window.top !== window.self || !RETURN_ADDRESSES.includes(returnAddress)) throw new Error("Bad address");
   const watchKey = await importWatchKey(query.get("watch_key") ?? "");
+  // The phone's watch app adds a state to this page's address, naming the app that the return address
+  // must hand the answer to. Without it, "Allow" there opens an app most phones don't have.
+  const state = query.has("state") ? { state: query.get("state") } : {};
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -40,7 +43,7 @@ async function start() {
       form.reset();
       form.hidden = true;
       show(texts.sent);
-      location.assign(`${returnAddress}?code=${code}`);
+      location.assign(`${returnAddress}?${new URLSearchParams({ code, ...state })}`);
     } catch {
       button.disabled = false;
       show(texts.failed);
