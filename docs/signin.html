@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The page may load only its own files and may not send anything anywhere: the form can't be
+     submitted and scripts can't make requests. The only way out is the redirect in signin.js. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>FermaxWear</title>
+<link rel="stylesheet" href="signin.css">
+<script type="module" src="signin.js"></script>
+</head>
+<body>
+<main>
+  <h1 data-text="title">Sign in to FermaxWear</h1>
+  <noscript><p>This page needs JavaScript to encrypt your sign-in.</p></noscript>
+  <p id="message" role="status" hidden></p>
+  <form id="form" method="post" hidden>
+    <p data-text="intro">Use your Fermax DuoxMe account. This page encrypts your details so that only your watch can read them.</p>
+    <label for="email" data-text="email">Email</label>
+    <input id="email" type="email" autocomplete="username" maxlength="256" required>
+    <label for="password" data-text="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" maxlength="256" required>
+    <button type="submit" data-text="send">Send to watch</button>
+  </form>
+  <footer>
+    <p data-text="unofficial">FermaxWear is an independent app. It is not made or endorsed by Fermax.</p>
+    <p><a href="privacy.html" data-text="privacy">Privacy policy</a></p>
+  </footer>
+</main>
+</body>
+</html>

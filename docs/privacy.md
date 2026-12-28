@@ -1,6 +1,6 @@
 # Privacy Policy for FermaxWear
 
-**Last updated: May 22, 2024**
+**Last updated: December 25, 2026**
 
 FermaxWear ("we", "us", or "our") respects your privacy and is committed to protecting it. This Privacy Policy explains how our mobile and wearable applications (the "App") handle information.
 
@@ -22,6 +22,8 @@ The App requires certain information to function, which is handled exclusively o
 
 ## 4. Third-Party Services
 The App communicates directly with **Fermax Cloud Services**. By using this App, you are also subject to Fermax's own Privacy Policy. Your login credentials (email and password) are used only once to authenticate with Fermax Cloud and are never stored by this App; they are exchanged for the tokens mentioned in Section 3.
+
+**Signing in on Wear OS:** you enter your credentials on a web page of ours that the App opens in your phone's browser. The page encrypts them in the browser with a one-time key so that only your watch can read them, and stores nothing. They reach the watch, still encrypted, through a Google web address (`wear.googleapis.com`) and Google's Wear OS software on your phone. The page is hosted on **GitHub Pages**; GitHub never receives your credentials but, like any web host, it can see your IP address when the page loads.
 
 ## 5. Permissions
 The App may request the following permissions:
